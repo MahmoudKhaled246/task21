@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>task 21</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div
+      class="container-fluid vh-100 d-flex justify-content-center align-items-center bg-dark"
+    >
+      <div
+        class="col-4 shadow border rounded d-flex flex-column gap-4 p-5 bg-warning"
+      >
+        <input
+          type="number"
+          placeholder="Please Enter The Price"
+          class="form-control"
+          id="price"
+        />
+        <input
+          type="number"
+          placeholder="Please Enter The Discount Value"
+          class="form-control"
+          id="discount"
+        />
+
+        <input
+          type="text"
+          disabled
+          placeholder="The Answer is.."
+          class="form-control"
+          id="priceAfter"
+        />
+
+        <button class="btn btn-success" onclick="calcDiscount()">
+          Calculate The Discount <i class="fa-solid fa-calculator"></i>
+        </button>
+
+        <a href="./inch.html" class="btn btn-secondary"
+          >Go To Next Example <i class="fa-solid fa-forward-step"></i
+        ></a>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./index.js"></script>
+  </body>
+</html>

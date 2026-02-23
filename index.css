@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+.container-fluid {
+  background-color: #f6f3ef;
+
+  .container {
+    width: 461px;
+    background-color: #fffffc;
+    border: 1px solid #bbd0ff;
+    padding: 52.5px 50px;
+    border-radius: 25px;
+
+    h1 {
+      font-family: Barlow;
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-align: center;
+      text-transform: capitalize;
+      color: #1576d6;
+      margin-bottom: 35px;
+    }
+
+    .label {
+      font-family: Barlow;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-transform: capitalize;
+      color: #25292c;
+      margin-bottom: 12px;
+    }
+
+    input {
+      width: 361px;
+      height: 50px;
+      opacity: 1;
+      border-radius: 12px;
+      border-width: 1px;
+      gap: 10px;
+      padding-top: 10px;
+      padding-right: 16px;
+      padding-bottom: 10px;
+      padding-left: 16px;
+      border: 1px solid #6c757d80;
+      margin-bottom: 16px;
+    }
+    input::placeholder {
+      font-family: Barlow;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-transform: capitalize;
+      color: #6c757d80;
+    }
+
+    button {
+      width: 361px;
+      height: 50px;
+      opacity: 1;
+      border-radius: 12px;
+      padding-top: 12px;
+      padding-right: 16px;
+      padding-bottom: 12px;
+      padding-left: 16px;
+
+      font-family: Barlow;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      vertical-align: middle;
+      text-transform: capitalize;
+      color: #fffffc;
+      background-color: #25292c;
+
+      opacity: 1;
+      border-radius: 12px;
+      border: 0;
+      outline: 0;
+      margin-bottom: 16px;
+    }
+
+    .result {
+      text-align: center;
+      font-family: Barlow;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      vertical-align: middle;
+      text-transform: lowercase;
+
+      width: 361px;
+      height: 50px;
+      opacity: 1;
+      border-radius: 12px;
+      border-width: 1px;
+      padding-top: 12px;
+      padding-right: 16px;
+      padding-bottom: 12px;
+      padding-left: 16px;
+      border: 1px solid #f4c123;
+    }
+
+    .back {
+      background-color: gray;
+    }
+  }
+}
